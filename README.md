@@ -1,93 +1,87 @@
-# NaviDeck
-Cyberdeck laptop
-
 🧠 NaviDeck
 
-Modular Cyberdeck Environment (Arch Linux + Hyprland)
+Portable Cyberdeck Environment (Arch Linux + Hyprland)
 
-NaviDeck is a portable, script-driven cyberdeck environment built on Arch Linux and Hyprland. It transforms a standard laptop into a multi-display command center for development, networking, media, and remote system control.
+NaviDeck is a modular, script-driven cyberdeck environment built on Arch Linux using Hyprland. It transforms a laptop into a multi-role command interface for development, networking, media, and remote system control.
 
-This project is part of a larger vision: a distributed, AI-powered ecosystem where this device acts as a mobile interface (“deck”) into a network of machines, services, and environments.
+This project is part of a larger goal: building a distributed personal infrastructure, where NaviDeck acts as a portable control terminal into a network of systems, services, and future AI integrations.
 
 ---
 
-🚀 Features
+🚀 Core Features
 
-- 🧩 10-Workspace Architecture
-  Role-based workspaces for terminal control, networking, media, gaming, and virtualization.
+- 🧩 Role-Based Workspace System (10 Workspaces)
+  Each workspace is designed for a specific function (networking, media, remote access, etc.)
 
-- 🕶️ Dual Display “Jack-In” Mode
-  Seamless transition between laptop display and XR glasses environment.
+- 🕶️ Dual-Display “Jack-In” Mode
+  Seamlessly transitions workloads to XR glasses for an immersive command environment
 
-- ⚡ Scripted Automation
-  One-key environment switching ("Super + G") with automatic app launching and workspace setup.
+- ⚡ Script-Driven Automation
+  Launch, organize, and manage entire environments using simple keybinds
 
-- 🌐 Networked Ecosystem
+- 🌐 Networked Ecosystem Integration
   
-  - Tailscale mesh networking
-  - Syncthing file synchronization
-  - Remote system access (SSH / NoMachine)
+  - Tailscale (mesh VPN)
+  - Syncthing (file sync)
+  - SSH / NoMachine (remote access)
 
-- 🔐 Security & Privacy Layer
+- 🔐 Security-Focused Workspaces
   
-  - ProtonVPN integration
-  - Tor (sandboxed with Firejail)
-  - Isolated workspace for experimentation
+  - ProtonVPN
+  - Tor (Firejail sandboxing)
+  - Isolated experimentation environment
 
-- 🎮 Media + Gaming Integration
+- 🎮 Media & Gaming Layer
   
   - Jellyfin streaming
   - Emulation (Dolphin, PCSX2)
   - Remote play (Moonlight, Steam)
 
-- 🎨 Cyberpunk UI/UX
-  
-  - Hyprland animations (neon/glitch style)
-  - Waybar with Japanese emoticon workspace indicators
-  - Themed wallpapers and visual identity per workspace
-
 ---
 
-🧠 System Architecture
+🧠 Architecture Overview
 
-NaviDeck is structured around functional workspace segmentation:
+NaviDeck is designed around functional separation via workspaces:
 
-💻 Laptop Display (eDP-1)
+💻 Local Display (eDP-1)
 
-Workspace| Role
-WS1| Terminal Command Center
-WS2| Network Monitoring
-WS3| VPN / Tor / Secure Networking
-WS4| File Management
-WS5| System + Audio Monitoring
+- WS1 → Terminal Command Center
+- WS2 → Network Monitoring
+- WS3 → Secure Networking (VPN / Tor)
+- WS4 → File Management
+- WS5 → System Monitoring
 
-🕶️ XR Glasses (DP-2)
+🕶️ XR Display (DP-2)
 
-Workspace| Role
-WS6| Remote Access (SSH / NoMachine)
-WS7| Web / Research
-WS8| Media (Jellyfin)
-WS9| Gaming / Remote Play
-WS10| Virtualization / Cyber Lab
+- WS6 → Remote Access (SSH / NoMachine)
+- WS7 → Web / Research
+- WS8 → Media (Jellyfin)
+- WS9 → Gaming / Streaming
+- WS10 → Virtualization / Cyber Lab
 
 ---
 
 🎮 Controls
 
-Keybind| Action
-"SUPER + G"| Activate “Jack-In” (XR workspace environment)
-"SUPER + SHIFT + G"| Return to laptop workspace
+Keybind| Function
+"SUPER + G"| Activate “Jack-In” mode (XR environment)
+"SUPER + SHIFT + G"| Return to local display
 
 ---
 
 🛠️ Tech Stack
 
-- OS: Arch Linux
-- WM: Hyprland
-- Bar: Waybar
-- Terminal: Ghostty
-- Editor: Neovim
-- File Managers: Dolphin, Yazi
+Core System
+
+- Arch Linux
+- Hyprland
+- Waybar
+
+Interface
+
+- Ghostty (terminal)
+- Neovim
+- Dolphin / Yazi
 
 Networking
 
@@ -95,11 +89,17 @@ Networking
 - Syncthing
 - ProtonVPN
 
-Tools
+Monitoring
 
-- Wireshark, nload, btop, cava
-- Tor Browser (Firejail sandbox)
-- virt-manager (VMs)
+- Wireshark
+- nload
+- btop
+- cava
+
+Virtualization & Security
+
+- virt-manager
+- Tor Browser (Firejail)
 
 Media & Gaming
 
@@ -112,76 +112,73 @@ Media & Gaming
 
 ---
 
-⚙️ Current Status
+⚙️ Installation (WIP)
 
-⚠️ Active Development
+git clone https://github.com/JosephNiwa/NaviDeck.git
+cd NaviDeck
+chmod +x install.sh
+./install.sh
 
-This project is currently being structured into a modular, reproducible setup.
-
-Upcoming improvements:
-
-- [ ] Full install script ("install.sh")
-- [ ] Config auto-deployment
-- [ ] Modular workspace launcher system
-- [ ] Logging + debugging tools
-- [ ] Hardware cyberdeck integration
+«⚠️ Setup scripts are currently in progress. Manual setup is still required.»
 
 ---
 
-🔮 Vision
+📁 Project Structure (Planned)
 
-NaviDeck is not just a desktop setup.
-
-It is designed to become a portable control interface for:
-
-- AI systems (local + remote)
-- Personal servers
-- Cybersecurity environments
-- Game development workflows
-- Global infrastructure (multi-location systems)
-
-This laptop acts as the entry point into a much larger system.
-
----
-
-📁 Planned Repository Structure
-
-navideck/
+NaviDeck/
 ├── config/        # Hyprland, Waybar, app configs
-├── scripts/       # Automation scripts (jack-in, workspace launch)
-├── setup/         # Install + service setup
-├── assets/        # Wallpapers, themes
+├── scripts/       # Automation (jack-in, workspace launch)
+├── setup/         # Package + service setup
+├── assets/        # Wallpapers, UI assets
 ├── docs/          # Architecture + notes
 └── install.sh
 
 ---
 
+🔮 Roadmap
+
+- [ ] Full automated install script
+- [ ] Config deployment system
+- [ ] Modular workspace launcher
+- [ ] Logging + debugging tools
+- [ ] AI assistant integration (local LLM)
+- [ ] Meeseeks agent framework integration
+- [ ] Custom cyberdeck hardware build
+
+---
+
 🧠 Philosophy
 
-- Everything has a role
-- Everything is scriptable
-- Everything is modular
-- The system should feel like an interface, not just a desktop
+NaviDeck is built on a few core ideas:
+
+- Systems should be modular
+- Interfaces should be intentional
+- Everything should be scriptable
+- A computer should feel like a tool, not just a desktop
 
 ---
 
-🤝 Future Integration
+🌍 Long-Term Vision
 
-- AI assistant system (local LLM + agents)
-- “Project Meeseeks” task-based agents
-- Godot-based visual interface layer
-- Custom cyberdeck hardware build
+NaviDeck will act as a portable interface into a global personal infrastructure, including:
+
+- Remote servers
+- AI systems
+- Development environments
+- Multi-location deployments
 
 ---
 
-📌 Author
+👤 Author
 
 Built by "JosephNiwa" (https://github.com/JosephNiwa)
 
 ---
 
-⚡ Final Note
+⚡ Status
 
-This project is a work in progress, but the goal is clear:
+🚧 Active development — transitioning from personal setup → fully reproducible system
 
-«Build a real, functional cyberdeck — not just something that looks cool, but something that does everything.»
+---
+
+«“Not just a setup — a system.”»
